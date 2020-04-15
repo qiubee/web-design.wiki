@@ -2,6 +2,7 @@
 
 1. [**Vragen**](#vragen)
 2. [**Bevindingen**](#bevindingen)
+2. [**Testen Toegankelijkheid**](#testen-toegankelijkheid)
 
 ## Vragen
 
@@ -67,3 +68,17 @@ Hij kan het journaal bekijken en websites nog normaal bekijken, en boeken of tek
 ### Irritaties
 
 Roger wil een knop hebben waarmee hij het beeld slim mee kan omkeren. Nu zet het programma het beeld helemaal in negatief i.p.v. een element te spiegelen. Ook vind hij de spraakassistent heel erg irritant, bijvoorbeeld als er een berichtje binnenkomt dan begint het gelijk praten.
+
+## Testen toegankelijkheid
+
+### Grafieken & Tabellen
+
+* Kan de trend in grafieken niet meer zien. Wil sneller een conclusie uit de grafiek hebben. Wat is het gemiddelde? Wat is de trend?
+* Als de data klopt en de essentie overhoudt dan is de data"visualisatie" perfect. Een X-ray van de data. Een versimpelde verzie van de data met de essentie van de tabel en grafiek met daar een samenvatting onder.
+* Contouren laten zien, i.p.v. het geheel. Met contrast kan je heel veel bereiken.
+* Wil concistentie in waar elementen staan, een stramien.
+* Wil met meer pixels het gebrek daaraan compenseren.
+* Als je enorm kan inzoomen, geeft het toch een beeld voor slechtzienden
+* Als het niet met spraak wordt ondersteund, begrijpt hij het (de grafiek) niet.
+
+**Hoe kun je een grafiek of tabel interpreteren als je slecht zicht hebt?**
