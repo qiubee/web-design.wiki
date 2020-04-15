@@ -1,4 +1,8 @@
-**Web Design**
+# Onderzoeks- en testbeschrijvingen
 
-* [**Kennismaking Roger**](https://github.com/qiubee/web-design/wiki/Kennismaking-Roger)
-* [**User Test 1: Toegankelijkheid tabel**](https://github.com/qiubee/web-design/wiki/User-Test-1:-Toegankelijkheid-tabel)
+In deze wiki staat de informatie en beschrijvingen over de uitgevoerde user tests en de kennismaking met Roger.
+
+## Inhoud
+
+1. [**Kennismaking Roger**](https://github.com/qiubee/web-design/wiki/Kennismaking-Roger)
+2. [**User Test 1: Toegankelijkheid tabel**](https://github.com/qiubee/web-design/wiki/User-Test-1:-Toegankelijkheid-tabel)
