@@ -1,7 +1,7 @@
 # Inhoud
 
-1. [Vragen](#vragen)
-2. [Bevindingen](#bevindingen)
+1. [**Vragen**](#vragen)
+2. [**Bevindingen**](#bevindingen)
 
 ## Vragen
 
