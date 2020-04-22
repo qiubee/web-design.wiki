@@ -1,5 +1,3 @@
-# User Test 2: Tabel voorlezer test
-
 Een test om de tabel voorlezer te onderzoeken. De waarden zijn uit de tabel gehaald en worden per waarde voorgelezen. Deze test is onder meer om te onderzoeken hoe de SuperNova screenreader door de tekst heen gaat.
 
 * Datum: 22 april 2020
