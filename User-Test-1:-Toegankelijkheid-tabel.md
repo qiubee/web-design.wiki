@@ -56,8 +56,8 @@ Hij kon niet door de tabel een tabben en kon niet de screenreader stopzetten. Hi
 
 ### Nieuwe gebruikerseisen
 
-* Roger wil kunnen pauzeren met het uitlezen van de tabel door de screenreader.
-* Roger wil met de Tab-toets door de tabel heen kunnen gaan.
-* Roger wil een donkere-modus
-* Roger wil dat de waarden in een tabel in de context worden voorgelezen.
-* Roger wil zelf een waarde in een tabel kunnen selecteren.
+1. Roger wil kunnen pauzeren met het uitlezen van de tabel door de screenreader.
+2. Roger wil met de Tab-toets door de tabel heen kunnen gaan.
+3. Roger wil een donkere-modus
+4. Roger wil dat de waarden in een tabel in de context worden voorgelezen.
+5. Roger wil zelf een waarde in een tabel kunnen selecteren.
