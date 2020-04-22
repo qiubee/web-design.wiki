@@ -63,4 +63,4 @@ Hij gebruikt ook een spiekblaadje met daarop alle sneltoetsen van de screenreade
 
 ### Nieuwe gebruikerseisen
 
-* Roger wil kunnen zien welk element focus heeft als de screenreader voorleest.
+1. Roger wil kunnen zien welk element focus heeft als de screenreader voorleest.
