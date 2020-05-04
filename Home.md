@@ -8,3 +8,4 @@ In deze wiki staat de informatie en beschrijvingen over de uitgevoerde user test
 2. [**User Test 1: Toegankelijkheid tabel**](https://github.com/qiubee/web-design/wiki/User-Test-1:-Toegankelijkheid-tabel)
 3. [**User Test 2: Tabel voorlezer test**](https://github.com/qiubee/web-design/wiki/User-Test-2:-Tabel-voorlezer-test)
 4. [**User Scenario**](https://github.com/qiubee/web-design/wiki/User-Scenario)
+5. [**Exclusive Design**](https://github.com/qiubee/web-design/wiki/Exclusive-Design)
