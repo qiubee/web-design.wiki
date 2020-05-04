@@ -21,7 +21,7 @@ Het kijken naar de sitaties van mensen met een beperking is een goede stap, maar
 
 Om het functionele karakter van het web te overbruggen, is het goed om vernieuwende ideeen te proberen. Door iets abstract toe te voegen die er misschien niet toe doet, kunnen er nieuwe, onontdekte ideeen opbloeien wat het ontwerp leuker kan maken.
 
-## Toepassing op website
+## Toepassing op de website
 
 ### Study situation
 
