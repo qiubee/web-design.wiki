@@ -1,5 +1,3 @@
-# Onderzoeks- en testbeschrijvingen
-
 In deze wiki staat de informatie en beschrijvingen over de uitgevoerde user tests en de kennismaking met Roger. Ook is het user scenario beschreven en zijn de Exclusive Design principes uitgelegd en is beschreven hoe die principes zijn toegepast.
 
 ## Inhoud
